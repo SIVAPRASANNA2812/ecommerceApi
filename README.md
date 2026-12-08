@@ -8,8 +8,7 @@ A scalable, production-ready E-Commerce Backend RESTful API built with **Java (S
 
 | Resource | Link |
 | :--- | :--- |
-| **OpenAPI 3 JSON Specification** | `http://localhost:8080/v3/api-docs` |
-| **Live API Render Base URL** | `https://ecommerceapi-urav.onrender.com` |
+| **OpenAPI 3 JSON Specification** | `[http://localhost:8080/v3/api-docs](https://ecommerceapi-urav.onrender.com/v3/api-docs)` |
 | **Interactive Render Swagger UI** | `https://ecommerceapi-urav.onrender.com/swagger-ui/index.html` |
 
 ---
